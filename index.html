@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijay | Professional Portfolio</title>
+    <meta name="description" content="Professional portfolio of Vijay showcasing projects, skills, education, and certifications.">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar">
+        <div class="nav-brand">VIJAY<span class="gradient-text">.</span></div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="certifications.html" class="nav-link">Certifications</a>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="hero-content fade-in">
+            <h1>Hi, I'm <span class="gradient-text">Vijay</span></h1>
+            <p>Welcome to my professional portfolio. I specialize in building creative, high-performance solutions and turning complex problems into elegant designs.</p>
+            <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                <a href="resume.jpeg" download="Vijay_Resume.jpeg" class="btn btn-primary">
+                    <i data-lucide="download" style="width: 18px; height: 18px; display: inline-block; vertical-align: middle; margin-right: 8px;"></i>
+                    Download Resume
+                </a>
+                <a href="mailto:contact@example.com" class="btn btn-outline">
+                    <i data-lucide="mail" style="width: 18px; height: 18px; display: inline-block; vertical-align: middle; margin-right: 8px;"></i>
+                    Contact Me
+                </a>
+            </div>
+        </div>
+        <div class="hero-image-wrapper fade-in" style="transition-delay: 0.2s;">
+            <img src="photo.jpeg" alt="Vijay" class="hero-image">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        setTimeout(() => {
+            document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+        }, 100);
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Vijay's Portfolio</title>
+    <meta name="description" content="View Vijay's professional projects and work.">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="blob blob-2" style="background: var(--secondary); top: 20%; left: 10%;"></div>
+
+    <nav class="navbar">
+        <div class="nav-brand">VIJAY<span class="gradient-text">.</span></div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="projects.html" class="nav-link active">Projects</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="certifications.html" class="nav-link">Certifications</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="section-title fade-in">Featured <span class="gradient-text">Projects</span></h1>
+        
+        <div class="grid">
+            <div class="card fade-in">
+                <div style="background: rgba(255,255,255,0.05); height: 150px; border-radius: 8px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="image" style="color: var(--text-muted); width: 48px; height: 48px;"></i>
+                </div>
+                <h3>E-Commerce Platform</h3>
+                <p>A full-stack e-commerce solution with dynamic product routing, cart management, and secure checkout integration.</p>
+                <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Project</a>
+            </div>
+            <div class="card fade-in" style="transition-delay: 0.1s;">
+                <div style="background: rgba(255,255,255,0.05); height: 150px; border-radius: 8px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="image" style="color: var(--text-muted); width: 48px; height: 48px;"></i>
+                </div>
+                <h3>Dashboard Analytics</h3>
+                <p>An interactive analytics dashboard visualizing complex datasets using responsive charts and real-time updates.</p>
+                <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Project</a>
+            </div>
+            <div class="card fade-in" style="transition-delay: 0.2s;">
+                <div style="background: rgba(255,255,255,0.05); height: 150px; border-radius: 8px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="image" style="color: var(--text-muted); width: 48px; height: 48px;"></i>
+                </div>
+                <h3>Portfolio Website</h3>
+                <p>This exact multi-page portfolio built with high-performance vanilla web technologies and fluid animations.</p>
+                <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Project</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

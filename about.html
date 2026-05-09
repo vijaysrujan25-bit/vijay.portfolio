@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Vijay's Portfolio</title>
+    <meta name="description" content="Learn more about Vijay's skills and background.">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="blob blob-1" style="background: var(--primary); top: 50%;"></div>
+
+    <nav class="navbar">
+        <div class="nav-brand">VIJAY<span class="gradient-text">.</span></div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link active">About</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+            <a href="education.html" class="nav-link">Education</a>
+            <a href="certifications.html" class="nav-link">Certifications</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="section-title fade-in">About <span class="gradient-text">Me</span></h1>
+        
+        <div class="fade-in" style="max-width: 800px; margin: 0 auto 4rem; text-align: center; font-size: 1.1rem; color: var(--text-muted);">
+            <p>I am a passionate professional dedicated to creating impactful solutions. With a strong foundation in modern technologies and a keen eye for design, I strive to deliver excellence in every project I undertake.</p>
+        </div>
+
+        <h2 class="section-title fade-in" style="font-size: 2rem;">My <span class="gradient-text">Skills</span></h2>
+        
+        <div class="grid">
+            <div class="card fade-in">
+                <i data-lucide="code" style="color: var(--primary); width: 32px; height: 32px; margin-bottom: 1rem;"></i>
+                <h3>Web Development</h3>
+                <p>Building responsive, accessible, and high-performance websites using modern frameworks and standard web technologies.</p>
+            </div>
+            <div class="card fade-in" style="transition-delay: 0.1s;">
+                <i data-lucide="pen-tool" style="color: var(--secondary); width: 32px; height: 32px; margin-bottom: 1rem;"></i>
+                <h3>UI/UX Design</h3>
+                <p>Crafting intuitive and aesthetically pleasing user interfaces that provide exceptional user experiences.</p>
+            </div>
+            <div class="card fade-in" style="transition-delay: 0.2s;">
+                <i data-lucide="server" style="color: var(--primary); width: 32px; height: 32px; margin-bottom: 1rem;"></i>
+                <h3>Backend Integration</h3>
+                <p>Connecting front-end applications with robust back-end services and APIs for dynamic content.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
